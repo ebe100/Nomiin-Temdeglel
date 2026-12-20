@@ -1,0 +1,6 @@
+{
+  "name": "Номын Тэмдэглэл",
+  "description": "Б.Ринчений Заан Залуудай болон Даниел Гоулманы Сэтгэл Хөдлөлийн Чадамж номын танилцуулга, нарийвчилсан шинжилгээ ба уншлагын тэмдэглэлийн вебсайт.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
